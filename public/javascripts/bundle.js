@@ -10823,14 +10823,14 @@ movingButton.on("click", function () {
     marginLeft: "20px"
   }, 1000);
 });
-var loadavg = jquery__WEBPACK_IMPORTED_MODULE_0___default()("#loadavg");
+var loadavg = jquery__WEBPACK_IMPORTED_MODULE_0___default()('#loadavg');
 setInterval(function () {
-  fetch("/server-status").then(function (response) {
+  fetch('/server-status').then(function (response) {
     return response.json();
   }).then(function (data) {
     loadavg.text(data.loadavg.toString());
   });
-}, 10);
+}, 1000);
 })();
 
 /******/ })()
