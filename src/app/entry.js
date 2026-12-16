@@ -15,12 +15,12 @@ movingButton.on("click", () => {
   block.animate({ marginLeft: "20px" }, 1000);
 });
 
-const loadavg = $("#loadavg");
+const loadavg = $('#loadavg');
 
 setInterval(() => {
-  fetch("/server-status")
-    .then((response) => response.json())
-    .then((data) => {
+  fetch('/server-status')
+    .then(response => response.json())
+    .then(data => {
       loadavg.text(data.loadavg.toString());
     });
-}, 10);
+}, 1000);
